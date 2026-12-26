@@ -25,10 +25,9 @@ book returns, and library records.
 - User-friendly interface
 
 ## 🛠️ Technologies Used
-- Frontend: [Enter technology]
-- Backend: [Enter technology]
-- Database: [Enter database]
-- Development Tool: [Enter IDE]
+- Frontend: [HTML,CSS,JS]
+- Backend: [Python]
+- Database: [MYSQL]
 
 ## 📂 Project Structure
 Library-management-system/
